@@ -1,1 +1,19 @@
+# Environment & secrets
 .env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Generated output artifacts
+outputs/
+images/
+
+# Jupyter & OS artifacts
+.ipynb_checkpoints/
+.DS_Store

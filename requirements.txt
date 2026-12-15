@@ -1,0 +1,9 @@
+google-genai==3.8.0
+langchain-core==1.5.3
+langchain-groq==1.1.2
+langchain-tavily==0.2.18
+langgraph==1.2.10
+markdown-it-py==4.2.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+streamlit==1.58.0
