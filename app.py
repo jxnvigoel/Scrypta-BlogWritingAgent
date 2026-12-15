@@ -214,11 +214,10 @@ def render_article(md_text: str, images: list[dict[str, Any]]) -> None:
 def main() -> None:
     st.set_page_config(
         page_title="Scrypta — AI Technical Blog Writer",
-        page_icon="✍️",
         layout="wide",
     )
 
-    st.title("✍️ Scrypta — Multi-Agent Technical Blog Writer")
+    st.title("Scrypta — Multi-Agent Technical Blog Writer")
     st.caption(
         "Plan, research, draft in parallel, and illustrate technical articles with LangGraph, Groq, Tavily, and Gemini."
     )
@@ -268,9 +267,9 @@ def main() -> None:
 
         st.divider()
         st.markdown("**Key Status**")
-        st.markdown(f"- `GROQ_API_KEY`: {'✅ Configured' if groq_key else '⚠️ Missing'}")
-        st.markdown(f"- `TAVILY_API_KEY`: {'✅ Configured' if tavily_key else '➖ Not set (closed-book fallback)'}")
-        st.markdown(f"- `GEMINI_API_KEY`: {'✅ Configured' if gemini_key else '➖ Not set (text-only fallback)'}")
+        st.markdown(f"- `GROQ_API_KEY`: {'Configured' if groq_key else 'Missing'}")
+        st.markdown(f"- `TAVILY_API_KEY`: {'Configured' if tavily_key else 'Not set (closed-book fallback)'}")
+        st.markdown(f"- `GEMINI_API_KEY`: {'Configured' if gemini_key else 'Not set (text-only fallback)'}")
 
     with st.form("blog_generator_form"):
         topic = st.text_area(

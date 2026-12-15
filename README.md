@@ -2,6 +2,8 @@
 
 Scrypta is a LangGraph-powered technical blog writing pipeline that plans, researches, drafts sections in parallel, and optionally generates technical diagrams to produce publication-ready Markdown articles.
 
+**Live App:** https://scrypta-blogwritingagent-haczruhkgac6gvruo9rjle.streamlit.app/
+
 ## Architecture Flow
 
 ```mermaid
